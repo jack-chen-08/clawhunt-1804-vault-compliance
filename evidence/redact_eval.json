@@ -1,0 +1,31 @@
+{
+  "samples": 220,
+  "recall": {
+    "phone": {
+      "hit": 76,
+      "total": 76
+    },
+    "address": {
+      "hit": 26,
+      "total": 26
+    },
+    "name": {
+      "hit": 56,
+      "total": 56
+    },
+    "id_card": {
+      "hit": 18,
+      "total": 18
+    },
+    "bank_card": {
+      "hit": 12,
+      "total": 12
+    }
+  },
+  "false_positives": {},
+  "clean_texts": {
+    "touched": 0,
+    "total": 70
+  },
+  "misses": []
+}

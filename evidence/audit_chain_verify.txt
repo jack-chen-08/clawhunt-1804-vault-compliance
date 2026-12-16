@@ -1,0 +1,6 @@
+OK: 4 rows, chain intact, head=e2aad88d51d59616...
+  #1 2026-12-14T17:01:25Z E10086 candidate.create c1
+  #2 2026-12-14T17:01:25Z E10086 candidate.create c2
+  #3 2026-12-14T17:01:25Z E10086 candidate.create c3
+  #4 2026-12-14T17:01:25Z E10088 retention.run retention
+exit=0

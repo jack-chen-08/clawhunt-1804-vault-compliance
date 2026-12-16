@@ -1,0 +1,3 @@
+FAIL: 4 rows, 1 problem(s)
+  seq=2 at=2026-12-14T17:01:25Z action=candidate.create kind=row_hash expected=08292e43051b0117... actual=5de02f7322a75a1d... affected_rows=2
+exit=1

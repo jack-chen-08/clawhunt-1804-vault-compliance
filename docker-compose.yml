@@ -1,0 +1,28 @@
+# 本地/演示部署：Postgres 16 + 应用容器。SQLite 单机跑法见 README。
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: clawhunt
+      POSTGRES_USER: clawhunt
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U clawhunt -d clawhunt"]
+      interval: 5s
+      retries: 10
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://clawhunt:${POSTGRES_PASSWORD}@db:5432/clawhunt
+      KMS_BACKEND: vault
+      VAULT_ADDR: ${VAULT_ADDR:-http://vault:8200}
+      VAULT_TOKEN: ${VAULT_TOKEN:-}
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:

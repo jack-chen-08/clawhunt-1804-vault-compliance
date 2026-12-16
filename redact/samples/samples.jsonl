@@ -1,0 +1,220 @@
+{"id": "s001", "category": "space_phone", "text": "你好，我的手机号是 138 4510 3214，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "13845103214"}]}
+{"id": "s002", "category": "space_phone", "text": "你好，我的手机号是 188 8080 1199，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18880801199"}]}
+{"id": "s003", "category": "space_phone", "text": "你好，我的手机号是 186 9086 2121，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18690862121"}]}
+{"id": "s004", "category": "space_phone", "text": "你好，我的手机号是 139 0803 3915，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "13908033915"}]}
+{"id": "s005", "category": "space_phone", "text": "你好，我的手机号是 151 9324 0463，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "15193240463"}]}
+{"id": "s006", "category": "space_phone", "text": "你好，我的手机号是 186 9592 2386，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18695922386"}]}
+{"id": "s007", "category": "space_phone", "text": "你好，我的手机号是 186 1842 5590，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18618425590"}]}
+{"id": "s008", "category": "space_phone", "text": "你好，我的手机号是 186 3852 5120，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18638525120"}]}
+{"id": "s009", "category": "space_phone", "text": "你好，我的手机号是 158 5549 4634，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "15855494634"}]}
+{"id": "s010", "category": "space_phone", "text": "你好，我的手机号是 186 9315 9449，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18693159449"}]}
+{"id": "s011", "category": "space_phone", "text": "你好，我的手机号是 188 4696 2717，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18846962717"}]}
+{"id": "s012", "category": "space_phone", "text": "你好，我的手机号是 151 3044 6224，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "15130446224"}]}
+{"id": "s013", "category": "space_phone", "text": "你好，我的手机号是 188 7679 9949，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18876799949"}]}
+{"id": "s014", "category": "space_phone", "text": "你好，我的手机号是 188 4459 6615，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18844596615"}]}
+{"id": "s015", "category": "space_phone", "text": "你好，我的手机号是 150 4628 2338，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "15046282338"}]}
+{"id": "s016", "category": "space_phone", "text": "你好，我的手机号是 138 2338 8373，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "13823388373"}]}
+{"id": "s017", "category": "space_phone", "text": "你好，我的手机号是 139 3267 5488，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "13932675488"}]}
+{"id": "s018", "category": "space_phone", "text": "你好，我的手机号是 188 8437 8097，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18884378097"}]}
+{"id": "s019", "category": "space_phone", "text": "你好，我的手机号是 186 9061 9107，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "18690619107"}]}
+{"id": "s020", "category": "space_phone", "text": "你好，我的手机号是 158 1255 8521，晚上七点后方便接电话", "expect": [{"type": "phone", "value": "15812558521"}]}
+{"id": "s021", "category": "hyphen_phone", "text": "联系方式 158-8755-7602，白天都可以打", "expect": [{"type": "phone", "value": "15887557602"}]}
+{"id": "s022", "category": "hyphen_phone", "text": "联系方式 158-6962-8381，白天都可以打", "expect": [{"type": "phone", "value": "15869628381"}]}
+{"id": "s023", "category": "hyphen_phone", "text": "联系方式 139-2561-4905，白天都可以打", "expect": [{"type": "phone", "value": "13925614905"}]}
+{"id": "s024", "category": "hyphen_phone", "text": "联系方式 138-1212-4246，白天都可以打", "expect": [{"type": "phone", "value": "13812124246"}]}
+{"id": "s025", "category": "hyphen_phone", "text": "联系方式 150-0274-1316，白天都可以打", "expect": [{"type": "phone", "value": "15002741316"}]}
+{"id": "s026", "category": "hyphen_phone", "text": "联系方式 150-7573-0014，白天都可以打", "expect": [{"type": "phone", "value": "15075730014"}]}
+{"id": "s027", "category": "hyphen_phone", "text": "联系方式 139-9854-2674，白天都可以打", "expect": [{"type": "phone", "value": "13998542674"}]}
+{"id": "s028", "category": "hyphen_phone", "text": "联系方式 138-4787-9259，白天都可以打", "expect": [{"type": "phone", "value": "13847879259"}]}
+{"id": "s029", "category": "hyphen_phone", "text": "联系方式 139-1513-6134，白天都可以打", "expect": [{"type": "phone", "value": "13915136134"}]}
+{"id": "s030", "category": "hyphen_phone", "text": "联系方式 138-4917-5454，白天都可以打", "expect": [{"type": "phone", "value": "13849175454"}]}
+{"id": "s031", "category": "hyphen_phone", "text": "联系方式 150-3013-5518，白天都可以打", "expect": [{"type": "phone", "value": "15030135518"}]}
+{"id": "s032", "category": "hyphen_phone", "text": "联系方式 138-6799-4327，白天都可以打", "expect": [{"type": "phone", "value": "13867994327"}]}
+{"id": "s033", "category": "hyphen_phone", "text": "联系方式 139-5099-2010，白天都可以打", "expect": [{"type": "phone", "value": "13950992010"}]}
+{"id": "s034", "category": "hyphen_phone", "text": "联系方式 158-0493-0403，白天都可以打", "expect": [{"type": "phone", "value": "15804930403"}]}
+{"id": "s035", "category": "hyphen_phone", "text": "联系方式 150-0357-8401，白天都可以打", "expect": [{"type": "phone", "value": "15003578401"}]}
+{"id": "s036", "category": "hyphen_phone", "text": "联系方式 139-7571-1197，白天都可以打", "expect": [{"type": "phone", "value": "13975711197"}]}
+{"id": "s037", "category": "hyphen_phone", "text": "联系方式 151-2337-9067，白天都可以打", "expect": [{"type": "phone", "value": "15123379067"}]}
+{"id": "s038", "category": "hyphen_phone", "text": "联系方式 139-3521-7627，白天都可以打", "expect": [{"type": "phone", "value": "13935217627"}]}
+{"id": "s039", "category": "hyphen_phone", "text": "联系方式 158-6057-4719，白天都可以打", "expect": [{"type": "phone", "value": "15860574719"}]}
+{"id": "s040", "category": "hyphen_phone", "text": "联系方式 138-1023-8020，白天都可以打", "expect": [{"type": "phone", "value": "13810238020"}]}
+{"id": "s041", "category": "plus86_phone", "text": "+86 158 6876 1076 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "15868761076"}]}
+{"id": "s042", "category": "plus86_phone", "text": "+86 186 3541 1446 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "18635411446"}]}
+{"id": "s043", "category": "plus86_phone", "text": "+86 186 2447 3033 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "18624473033"}]}
+{"id": "s044", "category": "plus86_phone", "text": "+86 188 1037 1569 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "18810371569"}]}
+{"id": "s045", "category": "plus86_phone", "text": "+86 151 2985 7831 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "15129857831"}]}
+{"id": "s046", "category": "plus86_phone", "text": "+86 150 4047 5520 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "15040475520"}]}
+{"id": "s047", "category": "plus86_phone", "text": "+86 139 5226 5041 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "13952265041"}]}
+{"id": "s048", "category": "plus86_phone", "text": "+86 186 5291 2917 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "18652912917"}]}
+{"id": "s049", "category": "plus86_phone", "text": "+86 138 6516 9452 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "13865169452"}]}
+{"id": "s050", "category": "plus86_phone", "text": "+86 158 2139 0860 是我常用号，可以加微信", "expect": [{"type": "phone", "value": "15821390860"}]}
+{"id": "s051", "category": "address_mixed", "text": "我现在住浙江省杭州市拱墅区莫干山路197号3单元1771室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省杭州市拱墅区莫干山路197号3单元1771室"}]}
+{"id": "s052", "category": "address_mixed", "text": "我现在住浙江省宁波市鄞州区天童北路233号5单元776室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省宁波市鄞州区天童北路233号5单元776室"}]}
+{"id": "s053", "category": "address_mixed", "text": "我现在住山东省青岛市市南区香港中路69号4单元603室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "山东省青岛市市南区香港中路69号4单元603室"}]}
+{"id": "s054", "category": "address_mixed", "text": "我现在住浙江省杭州市拱墅区莫干山路94号4单元2150室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省杭州市拱墅区莫干山路94号4单元2150室"}]}
+{"id": "s055", "category": "address_mixed", "text": "我现在住广东省深圳市南山区科苑南路63号6单元1933室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "广东省深圳市南山区科苑南路63号6单元1933室"}]}
+{"id": "s056", "category": "address_mixed", "text": "我现在住河南省郑州市金水区花园路204号6单元2135室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "河南省郑州市金水区花园路204号6单元2135室"}]}
+{"id": "s057", "category": "address_mixed", "text": "我现在住浙江省杭州市西湖区文三路186号5单元886室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省杭州市西湖区文三路186号5单元886室"}]}
+{"id": "s058", "category": "address_mixed", "text": "我现在住江苏省苏州市姑苏区人民路251号4单元600室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "江苏省苏州市姑苏区人民路251号4单元600室"}]}
+{"id": "s059", "category": "address_mixed", "text": "我现在住广东省深圳市南山区科苑南路70号5单元904室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "广东省深圳市南山区科苑南路70号5单元904室"}]}
+{"id": "s060", "category": "address_mixed", "text": "我现在住河南省郑州市金水区花园路138号2单元398室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "河南省郑州市金水区花园路138号2单元398室"}]}
+{"id": "s061", "category": "address_mixed", "text": "我现在住浙江省杭州市西湖区文三路149号2单元1632室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省杭州市西湖区文三路149号2单元1632室"}]}
+{"id": "s062", "category": "address_mixed", "text": "我现在住浙江省杭州市拱墅区莫干山路107号2单元1517室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省杭州市拱墅区莫干山路107号2单元1517室"}]}
+{"id": "s063", "category": "address_mixed", "text": "我现在住广东省深圳市南山区科苑南路246号3单元991室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "广东省深圳市南山区科苑南路246号3单元991室"}]}
+{"id": "s064", "category": "address_mixed", "text": "我现在住浙江省杭州市西湖区文三路218号1单元984室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省杭州市西湖区文三路218号1单元984室"}]}
+{"id": "s065", "category": "address_mixed", "text": "我现在住浙江省宁波市鄞州区天童北路131号4单元1443室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省宁波市鄞州区天童北路131号4单元1443室"}]}
+{"id": "s066", "category": "address_mixed", "text": "我现在住江苏省南京市鼓楼区中山北路255号3单元1196室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "江苏省南京市鼓楼区中山北路255号3单元1196室"}]}
+{"id": "s067", "category": "address_mixed", "text": "我现在住河南省郑州市金水区花园路103号2单元130室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "河南省郑州市金水区花园路103号2单元130室"}]}
+{"id": "s068", "category": "address_mixed", "text": "我现在住江苏省南京市鼓楼区中山北路40号4单元2171室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "江苏省南京市鼓楼区中山北路40号4单元2171室"}]}
+{"id": "s069", "category": "address_mixed", "text": "我现在住浙江省杭州市拱墅区莫干山路185号1单元826室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "浙江省杭州市拱墅区莫干山路185号1单元826室"}]}
+{"id": "s070", "category": "address_mixed", "text": "我现在住江苏省苏州市姑苏区人民路290号1单元1321室，骑车到站点大概十五分钟", "expect": [{"type": "address", "value": "江苏省苏州市姑苏区人民路290号1单元1321室"}]}
+{"id": "s071", "category": "foreign_name", "text": "I am Kevin Liu, I want to apply for the rider position", "expect": [{"type": "name", "value": "Kevin Liu"}]}
+{"id": "s072", "category": "foreign_name", "text": "I am Sophie Martin, I want to apply for the rider position", "expect": [{"type": "name", "value": "Sophie Martin"}]}
+{"id": "s073", "category": "foreign_name", "text": "I am Daniel Kim, I want to apply for the rider position", "expect": [{"type": "name", "value": "Daniel Kim"}]}
+{"id": "s074", "category": "foreign_name", "text": "I am Grace Chen, I want to apply for the rider position", "expect": [{"type": "name", "value": "Grace Chen"}]}
+{"id": "s075", "category": "foreign_name", "text": "I am Robert Hall, I want to apply for the rider position", "expect": [{"type": "name", "value": "Robert Hall"}]}
+{"id": "s076", "category": "foreign_name", "text": "I am Nina Patel, I want to apply for the rider position", "expect": [{"type": "name", "value": "Nina Patel"}]}
+{"id": "s077", "category": "foreign_name", "text": "I am Tom Baker, I want to apply for the rider position", "expect": [{"type": "name", "value": "Tom Baker"}]}
+{"id": "s078", "category": "foreign_name", "text": "I am Lucy Adams, I want to apply for the rider position", "expect": [{"type": "name", "value": "Lucy Adams"}]}
+{"id": "s079", "category": "foreign_name", "text": "I am Mark Evans, I want to apply for the rider position", "expect": [{"type": "name", "value": "Mark Evans"}]}
+{"id": "s080", "category": "foreign_name", "text": "I am Amy Turner, I want to apply for the rider position", "expect": [{"type": "name", "value": "Amy Turner"}]}
+{"id": "s081", "category": "foreign_name", "text": "I am Tony Stark, I want to apply for the rider position", "expect": [{"type": "name", "value": "Tony Stark"}]}
+{"id": "s082", "category": "foreign_name", "text": "I am Emily Clark, I want to apply for the rider position", "expect": [{"type": "name", "value": "Emily Clark"}]}
+{"id": "s083", "category": "foreign_name", "text": "I am Michael Brown, I want to apply for the rider position", "expect": [{"type": "name", "value": "Michael Brown"}]}
+{"id": "s084", "category": "foreign_name", "text": "I am Sarah Wilson, I want to apply for the rider position", "expect": [{"type": "name", "value": "Sarah Wilson"}]}
+{"id": "s085", "category": "foreign_name", "text": "I am David Miller, I want to apply for the rider position", "expect": [{"type": "name", "value": "David Miller"}]}
+{"id": "s086", "category": "foreign_name", "text": "I am Anna Petrova, I want to apply for the rider position", "expect": [{"type": "name", "value": "Anna Petrova"}]}
+{"id": "s087", "category": "foreign_name", "text": "I am John Smith, I want to apply for the rider position", "expect": [{"type": "name", "value": "John Smith"}]}
+{"id": "s088", "category": "foreign_name", "text": "I am Maria Garcia, I want to apply for the rider position", "expect": [{"type": "name", "value": "Maria Garcia"}]}
+{"id": "s089", "category": "foreign_name", "text": "I am Peter Novak, I want to apply for the rider position", "expect": [{"type": "name", "value": "Peter Novak"}]}
+{"id": "s090", "category": "foreign_name", "text": "I am Linda Evans, I want to apply for the rider position", "expect": [{"type": "name", "value": "Linda Evans"}]}
+{"id": "s091", "category": "cn_en_mixed", "text": "我叫史丽，送过 meituan 两年，电话 138-4771-7298", "expect": [{"type": "name", "value": "史丽"}, {"type": "phone", "value": "13847717298"}]}
+{"id": "s092", "category": "cn_en_mixed", "text": "我叫覃一娜，送过 meituan 两年，电话 139-9525-4509", "expect": [{"type": "name", "value": "覃一娜"}, {"type": "phone", "value": "13995254509"}]}
+{"id": "s093", "category": "cn_en_mixed", "text": "我叫孔英雨，送过 meituan 两年，电话 151-2377-9213", "expect": [{"type": "name", "value": "孔英雨"}, {"type": "phone", "value": "15123779213"}]}
+{"id": "s094", "category": "cn_en_mixed", "text": "我叫姜建，送过 meituan 两年，电话 150-0438-8197", "expect": [{"type": "name", "value": "姜建"}, {"type": "phone", "value": "15004388197"}]}
+{"id": "s095", "category": "cn_en_mixed", "text": "我叫付洋，送过 meituan 两年，电话 139-3606-4133", "expect": [{"type": "name", "value": "付洋"}, {"type": "phone", "value": "13936064133"}]}
+{"id": "s096", "category": "cn_en_mixed", "text": "我叫韦思涵，送过 meituan 两年，电话 158-4655-0627", "expect": [{"type": "name", "value": "韦思涵"}, {"type": "phone", "value": "15846550627"}]}
+{"id": "s097", "category": "cn_en_mixed", "text": "我叫肖轩强，送过 meituan 两年，电话 151-3621-7036", "expect": [{"type": "name", "value": "肖轩强"}, {"type": "phone", "value": "15136217036"}]}
+{"id": "s098", "category": "cn_en_mixed", "text": "我叫侯欣静，送过 meituan 两年，电话 186-1157-3507", "expect": [{"type": "name", "value": "侯欣静"}, {"type": "phone", "value": "18611573507"}]}
+{"id": "s099", "category": "cn_en_mixed", "text": "我叫程子诺，送过 meituan 两年，电话 139-9549-6118", "expect": [{"type": "name", "value": "程子诺"}, {"type": "phone", "value": "13995496118"}]}
+{"id": "s100", "category": "cn_en_mixed", "text": "我叫刘欣华，送过 meituan 两年，电话 138-1333-7161", "expect": [{"type": "name", "value": "刘欣华"}, {"type": "phone", "value": "13813337161"}]}
+{"id": "s101", "category": "cn_en_mixed", "text": "我叫沈艳涵，送过 meituan 两年，电话 188-7251-1923", "expect": [{"type": "name", "value": "沈艳涵"}, {"type": "phone", "value": "18872511923"}]}
+{"id": "s102", "category": "cn_en_mixed", "text": "我叫尹刚刚，送过 meituan 两年，电话 150-7940-2242", "expect": [{"type": "name", "value": "尹刚刚"}, {"type": "phone", "value": "15079402242"}]}
+{"id": "s103", "category": "cn_en_mixed", "text": "我叫袁华涵，送过 meituan 两年，电话 139-7548-3658", "expect": [{"type": "name", "value": "袁华涵"}, {"type": "phone", "value": "13975483658"}]}
+{"id": "s104", "category": "cn_en_mixed", "text": "我叫郝洋，送过 meituan 两年，电话 186-7903-4043", "expect": [{"type": "name", "value": "郝洋"}, {"type": "phone", "value": "18679034043"}]}
+{"id": "s105", "category": "cn_en_mixed", "text": "我叫段国，送过 meituan 两年，电话 150-7315-3054", "expect": [{"type": "name", "value": "段国"}, {"type": "phone", "value": "15073153054"}]}
+{"id": "s106", "category": "cn_en_mixed", "text": "我叫龚诺，送过 meituan 两年，电话 150-1361-8175", "expect": [{"type": "name", "value": "龚诺"}, {"type": "phone", "value": "15013618175"}]}
+{"id": "s107", "category": "cn_en_mixed", "text": "我叫周超，送过 meituan 两年，电话 186-2682-7919", "expect": [{"type": "name", "value": "周超"}, {"type": "phone", "value": "18626827919"}]}
+{"id": "s108", "category": "cn_en_mixed", "text": "我叫任英，送过 meituan 两年，电话 186-2318-4273", "expect": [{"type": "name", "value": "任英"}, {"type": "phone", "value": "18623184273"}]}
+{"id": "s109", "category": "cn_en_mixed", "text": "我叫夏芳桂，送过 meituan 两年，电话 138-6662-6852", "expect": [{"type": "name", "value": "夏芳桂"}, {"type": "phone", "value": "13866626852"}]}
+{"id": "s110", "category": "cn_en_mixed", "text": "我叫曾刚，送过 meituan 两年，电话 188-5561-6454", "expect": [{"type": "name", "value": "曾刚"}, {"type": "phone", "value": "18855616454"}]}
+{"id": "s111", "category": "normal_text", "text": "我在余杭区跑过半年的众包，想转全职看看，这是第1次咨询。", "expect": []}
+{"id": "s112", "category": "normal_text", "text": "电动车是自己买的，电池能跑八十公里，够一天用，这是第2次咨询。", "expect": []}
+{"id": "s113", "category": "normal_text", "text": "上个月刚从老家来杭州，想找个稳定的活干，这是第3次咨询。", "expect": []}
+{"id": "s114", "category": "normal_text", "text": "站点离我住的地方不远，骑车十分钟能到，这是第4次咨询。", "expect": []}
+{"id": "s115", "category": "normal_text", "text": "之前开过小货车，有 C1 驾照，配送也做过，这是第5次咨询。", "expect": []}
+{"id": "s116", "category": "normal_text", "text": "我每周能上六天班，早上八点到晚上八点都可以，这是第6次咨询。", "expect": []}
+{"id": "s117", "category": "normal_text", "text": "想问一下入职需要准备什么材料，健康证还在办，这是第7次咨询。", "expect": []}
+{"id": "s118", "category": "normal_text", "text": "听说这边是按单结算，想了解一下大概什么时候能上岗，这是第8次咨询。", "expect": []}
+{"id": "s119", "category": "normal_text", "text": "我朋友也在你们站点跑单，他介绍我来的，这是第9次咨询。", "expect": []}
+{"id": "s120", "category": "normal_text", "text": "想问一下跑单的车是公司配还是自己买，充电方便吗，这是第10次咨询。", "expect": []}
+{"id": "s121", "category": "normal_text", "text": "我在余杭区跑过半年的众包，想转全职看看，这是第11次咨询。", "expect": []}
+{"id": "s122", "category": "normal_text", "text": "电动车是自己买的，电池能跑八十公里，够一天用，这是第12次咨询。", "expect": []}
+{"id": "s123", "category": "normal_text", "text": "上个月刚从老家来杭州，想找个稳定的活干，这是第13次咨询。", "expect": []}
+{"id": "s124", "category": "normal_text", "text": "站点离我住的地方不远，骑车十分钟能到，这是第14次咨询。", "expect": []}
+{"id": "s125", "category": "normal_text", "text": "之前开过小货车，有 C1 驾照，配送也做过，这是第15次咨询。", "expect": []}
+{"id": "s126", "category": "normal_text", "text": "我每周能上六天班，早上八点到晚上八点都可以，这是第16次咨询。", "expect": []}
+{"id": "s127", "category": "normal_text", "text": "想问一下入职需要准备什么材料，健康证还在办，这是第17次咨询。", "expect": []}
+{"id": "s128", "category": "normal_text", "text": "听说这边是按单结算，想了解一下大概什么时候能上岗，这是第18次咨询。", "expect": []}
+{"id": "s129", "category": "normal_text", "text": "我朋友也在你们站点跑单，他介绍我来的，这是第19次咨询。", "expect": []}
+{"id": "s130", "category": "normal_text", "text": "想问一下跑单的车是公司配还是自己买，充电方便吗，这是第20次咨询。", "expect": []}
+{"id": "s131", "category": "normal_text", "text": "我在余杭区跑过半年的众包，想转全职看看，这是第21次咨询。", "expect": []}
+{"id": "s132", "category": "normal_text", "text": "电动车是自己买的，电池能跑八十公里，够一天用，这是第22次咨询。", "expect": []}
+{"id": "s133", "category": "normal_text", "text": "上个月刚从老家来杭州，想找个稳定的活干，这是第23次咨询。", "expect": []}
+{"id": "s134", "category": "normal_text", "text": "站点离我住的地方不远，骑车十分钟能到，这是第24次咨询。", "expect": []}
+{"id": "s135", "category": "normal_text", "text": "之前开过小货车，有 C1 驾照，配送也做过，这是第25次咨询。", "expect": []}
+{"id": "s136", "category": "normal_text", "text": "我每周能上六天班，早上八点到晚上八点都可以，这是第26次咨询。", "expect": []}
+{"id": "s137", "category": "normal_text", "text": "想问一下入职需要准备什么材料，健康证还在办，这是第27次咨询。", "expect": []}
+{"id": "s138", "category": "normal_text", "text": "听说这边是按单结算，想了解一下大概什么时候能上岗，这是第28次咨询。", "expect": []}
+{"id": "s139", "category": "normal_text", "text": "我朋友也在你们站点跑单，他介绍我来的，这是第29次咨询。", "expect": []}
+{"id": "s140", "category": "normal_text", "text": "想问一下跑单的车是公司配还是自己买，充电方便吗，这是第30次咨询。", "expect": []}
+{"id": "s141", "category": "normal_text", "text": "我在余杭区跑过半年的众包，想转全职看看，这是第31次咨询。", "expect": []}
+{"id": "s142", "category": "normal_text", "text": "电动车是自己买的，电池能跑八十公里，够一天用，这是第32次咨询。", "expect": []}
+{"id": "s143", "category": "normal_text", "text": "上个月刚从老家来杭州，想找个稳定的活干，这是第33次咨询。", "expect": []}
+{"id": "s144", "category": "normal_text", "text": "站点离我住的地方不远，骑车十分钟能到，这是第34次咨询。", "expect": []}
+{"id": "s145", "category": "normal_text", "text": "之前开过小货车，有 C1 驾照，配送也做过，这是第35次咨询。", "expect": []}
+{"id": "s146", "category": "normal_text", "text": "我每周能上六天班，早上八点到晚上八点都可以，这是第36次咨询。", "expect": []}
+{"id": "s147", "category": "normal_text", "text": "想问一下入职需要准备什么材料，健康证还在办，这是第37次咨询。", "expect": []}
+{"id": "s148", "category": "normal_text", "text": "听说这边是按单结算，想了解一下大概什么时候能上岗，这是第38次咨询。", "expect": []}
+{"id": "s149", "category": "normal_text", "text": "我朋友也在你们站点跑单，他介绍我来的，这是第39次咨询。", "expect": []}
+{"id": "s150", "category": "normal_text", "text": "想问一下跑单的车是公司配还是自己买，充电方便吗，这是第40次咨询。", "expect": []}
+{"id": "s151", "category": "non_phone_number", "text": "我的订单号是 20251214000123，麻烦帮我查一下（补充 1）", "expect": []}
+{"id": "s152", "category": "non_phone_number", "text": "客服热线 400-123-4567 打不通，人工一直排队（补充 2）", "expect": []}
+{"id": "s153", "category": "non_phone_number", "text": "快递单号 SF1234567890123 已经显示签收了（补充 3）", "expect": []}
+{"id": "s154", "category": "non_phone_number", "text": "我的工号 E10086，之前是在宁波站点跑的（补充 4）", "expect": []}
+{"id": "s155", "category": "non_phone_number", "text": "预约时间是 12 月 20 日上午 10:30，站点在人民路（补充 5）", "expect": []}
+{"id": "s156", "category": "non_phone_number", "text": "银行卡后四位 4321，不用发给我（补充 6）", "expect": []}
+{"id": "s157", "category": "non_phone_number", "text": "身份证号我记不清，就记得是 3301 开头（补充 7）", "expect": []}
+{"id": "s158", "category": "non_phone_number", "text": "我 1991 年 5 月出生，今年 34 岁，能跑全职（补充 8）", "expect": []}
+{"id": "s159", "category": "non_phone_number", "text": "下周一到周五都可以面试，下午两点后人少（补充 9）", "expect": []}
+{"id": "s160", "category": "non_phone_number", "text": "我住在滨江区，距离站点大概 3.5 公里，骑车 12 分钟（补充 10）", "expect": []}
+{"id": "s161", "category": "non_phone_number", "text": "我的订单号是 20251214000123，麻烦帮我查一下（补充 11）", "expect": []}
+{"id": "s162", "category": "non_phone_number", "text": "客服热线 400-123-4567 打不通，人工一直排队（补充 12）", "expect": []}
+{"id": "s163", "category": "non_phone_number", "text": "快递单号 SF1234567890123 已经显示签收了（补充 13）", "expect": []}
+{"id": "s164", "category": "non_phone_number", "text": "我的工号 E10086，之前是在宁波站点跑的（补充 14）", "expect": []}
+{"id": "s165", "category": "non_phone_number", "text": "预约时间是 12 月 20 日上午 10:30，站点在人民路（补充 15）", "expect": []}
+{"id": "s166", "category": "non_phone_number", "text": "银行卡后四位 4321，不用发给我（补充 16）", "expect": []}
+{"id": "s167", "category": "non_phone_number", "text": "身份证号我记不清，就记得是 3301 开头（补充 17）", "expect": []}
+{"id": "s168", "category": "non_phone_number", "text": "我 1991 年 5 月出生，今年 34 岁，能跑全职（补充 18）", "expect": []}
+{"id": "s169", "category": "non_phone_number", "text": "下周一到周五都可以面试，下午两点后人少（补充 19）", "expect": []}
+{"id": "s170", "category": "non_phone_number", "text": "我住在滨江区，距离站点大概 3.5 公里，骑车 12 分钟（补充 20）", "expect": []}
+{"id": "s171", "category": "bad_checksum_id", "text": "我身份证号是 440305198512079590，上次填错了不知道还能不能改", "expect": []}
+{"id": "s172", "category": "bad_checksum_id", "text": "我身份证号是 330105200104226150，上次填错了不知道还能不能改", "expect": []}
+{"id": "s173", "category": "bad_checksum_id", "text": "我身份证号是 320508199604234610，上次填错了不知道还能不能改", "expect": []}
+{"id": "s174", "category": "bad_checksum_id", "text": "我身份证号是 330105199609165480，上次填错了不知道还能不能改", "expect": []}
+{"id": "s175", "category": "bad_checksum_id", "text": "我身份证号是 320106200105162430，上次填错了不知道还能不能改", "expect": []}
+{"id": "s176", "category": "bad_checksum_id", "text": "我身份证号是 320508198702176540，上次填错了不知道还能不能改", "expect": []}
+{"id": "s177", "category": "bad_checksum_id", "text": "我身份证号是 320508199612033900，上次填错了不知道还能不能改", "expect": []}
+{"id": "s178", "category": "bad_checksum_id", "text": "我身份证号是 440305199403078520，上次填错了不知道还能不能改", "expect": []}
+{"id": "s179", "category": "bad_checksum_id", "text": "我身份证号是 370202200210208000，上次填错了不知道还能不能改", "expect": []}
+{"id": "s180", "category": "bad_checksum_id", "text": "我身份证号是 320508199607216850，上次填错了不知道还能不能改", "expect": []}
+{"id": "s181", "category": "valid_id", "text": "身份证号码 510107199810202394，已年满 18 周岁", "expect": [{"type": "id_card", "value": "510107199810202394"}]}
+{"id": "s182", "category": "valid_id", "text": "身份证号码 330105198604108718，已年满 18 周岁", "expect": [{"type": "id_card", "value": "330105198604108718"}]}
+{"id": "s183", "category": "valid_id", "text": "身份证号码 320508200309287855，已年满 18 周岁", "expect": [{"type": "id_card", "value": "320508200309287855"}]}
+{"id": "s184", "category": "valid_id", "text": "身份证号码 410105199303029535，已年满 18 周岁", "expect": [{"type": "id_card", "value": "410105199303029535"}]}
+{"id": "s185", "category": "valid_id", "text": "身份证号码 370202199507233689，已年满 18 周岁", "expect": [{"type": "id_card", "value": "370202199507233689"}]}
+{"id": "s186", "category": "valid_id", "text": "身份证号码 510107200002064224，已年满 18 周岁", "expect": [{"type": "id_card", "value": "510107200002064224"}]}
+{"id": "s187", "category": "valid_id", "text": "身份证号码 320508200403030642，已年满 18 周岁", "expect": [{"type": "id_card", "value": "320508200403030642"}]}
+{"id": "s188", "category": "valid_id", "text": "身份证号码 320106198607073877，已年满 18 周岁", "expect": [{"type": "id_card", "value": "320106198607073877"}]}
+{"id": "s189", "category": "valid_id", "text": "身份证号码 42010320010826397X，已年满 18 周岁", "expect": [{"type": "id_card", "value": "42010320010826397X"}]}
+{"id": "s190", "category": "valid_id", "text": "身份证号码 330106198503020908，已年满 18 周岁", "expect": [{"type": "id_card", "value": "330106198503020908"}]}
+{"id": "s191", "category": "valid_id", "text": "身份证号码 420103199502187666，已年满 18 周岁", "expect": [{"type": "id_card", "value": "420103199502187666"}]}
+{"id": "s192", "category": "valid_id", "text": "身份证号码 370202199903047298，已年满 18 周岁", "expect": [{"type": "id_card", "value": "370202199903047298"}]}
+{"id": "s193", "category": "valid_card", "text": "工资银行卡号 622202463385077273，开户行是工商银行", "expect": [{"type": "bank_card", "value": "622202463385077273"}]}
+{"id": "s194", "category": "valid_card", "text": "工资银行卡号 6222026229962042，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222026229962042"}]}
+{"id": "s195", "category": "valid_card", "text": "工资银行卡号 6222020386425281，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222020386425281"}]}
+{"id": "s196", "category": "valid_card", "text": "工资银行卡号 6222023833706143667，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222023833706143667"}]}
+{"id": "s197", "category": "valid_card", "text": "工资银行卡号 62220255684694924，开户行是工商银行", "expect": [{"type": "bank_card", "value": "62220255684694924"}]}
+{"id": "s198", "category": "valid_card", "text": "工资银行卡号 6222022355400973216，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222022355400973216"}]}
+{"id": "s199", "category": "valid_card", "text": "工资银行卡号 6222026870629826207，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222026870629826207"}]}
+{"id": "s200", "category": "valid_card", "text": "工资银行卡号 6222024974161472，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222024974161472"}]}
+{"id": "s201", "category": "valid_card", "text": "工资银行卡号 6222027561488224，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222027561488224"}]}
+{"id": "s202", "category": "valid_card", "text": "工资银行卡号 622202332621337785，开户行是工商银行", "expect": [{"type": "bank_card", "value": "622202332621337785"}]}
+{"id": "s203", "category": "valid_card", "text": "工资银行卡号 6222028993781641640，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222028993781641640"}]}
+{"id": "s204", "category": "valid_card", "text": "工资银行卡号 6222027678472848，开户行是工商银行", "expect": [{"type": "bank_card", "value": "6222027678472848"}]}
+{"id": "s205", "category": "cn_name_ctx", "text": "您好，我姓陆，我叫陆丽超，想咨询报名", "expect": [{"type": "name", "value": "陆丽超"}]}
+{"id": "s206", "category": "cn_name_ctx", "text": "您好，我姓杜，我叫杜国刚，想咨询报名", "expect": [{"type": "name", "value": "杜国刚"}]}
+{"id": "s207", "category": "cn_name_ctx", "text": "您好，我姓廖，我叫廖子磊，想咨询报名", "expect": [{"type": "name", "value": "廖子磊"}]}
+{"id": "s208", "category": "cn_name_ctx", "text": "您好，我姓郭，我叫郭子敏，想咨询报名", "expect": [{"type": "name", "value": "郭子敏"}]}
+{"id": "s209", "category": "cn_name_ctx", "text": "您好，我姓高，我叫高刚一，想咨询报名", "expect": [{"type": "name", "value": "高刚一"}]}
+{"id": "s210", "category": "cn_name_ctx", "text": "您好，我姓陈，我叫陈远，想咨询报名", "expect": [{"type": "name", "value": "陈远"}]}
+{"id": "s211", "category": "cn_name_ctx", "text": "您好，我姓尹，我叫尹伟，想咨询报名", "expect": [{"type": "name", "value": "尹伟"}]}
+{"id": "s212", "category": "cn_name_ctx", "text": "您好，我姓戴，我叫戴志涵，想咨询报名", "expect": [{"type": "name", "value": "戴志涵"}]}
+{"id": "s213", "category": "cn_name_ctx", "text": "您好，我姓余，我叫余强敏，想咨询报名", "expect": [{"type": "name", "value": "余强敏"}]}
+{"id": "s214", "category": "cn_name_ctx", "text": "您好，我姓周，我叫周华涵，想咨询报名", "expect": [{"type": "name", "value": "周华涵"}]}
+{"id": "s215", "category": "combined", "text": "我叫严子，手机 150 0186 9524，身份证 440305199205263869，住四川省成都市武侯区人民南路88号3单元1544室", "expect": [{"type": "name", "value": "严子"}, {"type": "phone", "value": "15001869524"}, {"type": "id_card", "value": "440305199205263869"}, {"type": "address", "value": "四川省成都市武侯区人民南路88号3单元1544室"}]}
+{"id": "s216", "category": "combined", "text": "我叫杜洋，手机 151 0761 0506，身份证 320106199902255459，住江苏省苏州市姑苏区人民路194号1单元1179室", "expect": [{"type": "name", "value": "杜洋"}, {"type": "phone", "value": "15107610506"}, {"type": "id_card", "value": "320106199902255459"}, {"type": "address", "value": "江苏省苏州市姑苏区人民路194号1单元1179室"}]}
+{"id": "s217", "category": "combined", "text": "我叫邓平超，手机 151 9034 1475，身份证 330105199604063841，住广东省深圳市南山区科苑南路126号3单元2364室", "expect": [{"type": "name", "value": "邓平超"}, {"type": "phone", "value": "15190341475"}, {"type": "id_card", "value": "330105199604063841"}, {"type": "address", "value": "广东省深圳市南山区科苑南路126号3单元2364室"}]}
+{"id": "s218", "category": "combined", "text": "我叫侯敏，手机 150 9289 9612，身份证 440305199406266724，住河南省郑州市金水区花园路25号2单元1404室", "expect": [{"type": "name", "value": "侯敏"}, {"type": "phone", "value": "15092899612"}, {"type": "id_card", "value": "440305199406266724"}, {"type": "address", "value": "河南省郑州市金水区花园路25号2单元1404室"}]}
+{"id": "s219", "category": "combined", "text": "我叫段诺英，手机 150 1019 5780，身份证 320508199008192419，住江苏省南京市鼓楼区中山北路153号5单元934室", "expect": [{"type": "name", "value": "段诺英"}, {"type": "phone", "value": "15010195780"}, {"type": "id_card", "value": "320508199008192419"}, {"type": "address", "value": "江苏省南京市鼓楼区中山北路153号5单元934室"}]}
+{"id": "s220", "category": "combined", "text": "我叫唐建，手机 188 2795 2671，身份证 320508199911024980，住江苏省苏州市姑苏区人民路190号5单元1157室", "expect": [{"type": "name", "value": "唐建"}, {"type": "phone", "value": "18827952671"}, {"type": "id_card", "value": "320508199911024980"}, {"type": "address", "value": "江苏省苏州市姑苏区人民路190号5单元1157室"}]}
